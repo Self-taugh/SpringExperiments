@@ -25,7 +25,7 @@ public class TestRESTController {
     private final AtomicLong counter = new AtomicLong();
     @GetMapping("/")
     public String index() {
-        return "Greetings from Spring Boot!";
+        return "This site wrote on Java with Spring framework. What is his purpose?";
     }
 
     @GetMapping("/test")
